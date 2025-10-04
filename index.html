@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kayseri Hackathon 2025!</title>
+</head>
+<body>
+  <h1>
+    </h1>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Flexbox Navbar</title>
+<style>
+  /* Reset default margin and padding */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Navbar container */
+  nav {
+    display: flex;
+    justify-content: space-between; /* space between logo and menu */
+    align-items: center;            /* vertically center items */
+    padding: 0 20px;
+    background-color: #333;
+    height: 60px;
+  }
+
+  /* Logo */
+  .logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  /* Menu */
+  ul.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+
+  ul.menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  ul.menu li a:hover {
+    color: #ff6600;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">YKM</a>
+  <ul class="menu">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tekstil Atıklarının Çevreye Zararları</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .intro {
+            background: #f8f9fa;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            border-radius: 10px;
+        }
+
+        .intro h2 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #e74c3c;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .zararlar {
+            margin-bottom: 4rem;
+        }
+
+        .zarar-item {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-left: 5px solid #e74c3c;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .zarar-item h3 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .zarar-item p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .cozumler {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            margin-bottom: 3rem;
+        }
+
+        .cozumler h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+        .cozum-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .cozum-item {
+            background: rgba(255,255,255,0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+
+        .cozum-item h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 5px;
+        }
+
+        .warning-box h3 {
+            color: #856404;
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌍 Tekstil Atıklarının Çevreye Zararları</h1>
+        <p>Moda endüstrisinin görünmeyen kirli yüzü</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h2>Tekstil Endüstrisi: Dünyanın En Kirletici Sektörlerinden Biri</h2>
+            <p>Tekstil ve moda endüstrisi, petrol endüstrisinden sonra dünyanın en fazla kirleten ikinci sektörü konumundadır. Her yıl milyonlarca ton tekstil atığı çöplüklere gömülmekte veya yakılmaktadır.</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">92M</div>
+                <div class="stat-label">Ton tekstil atığı / yıl</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">200</div>
+                <div class="stat-label">Yıl parçalanma süresi</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">20%</div>
+                <div class="stat-label">Küresel su kirliliği</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">10%</div>
+                <div class="stat-label">Küresel karbon emisyonu</div>
+            </div>
+        </div>
+
+        <div class="zararlar">
+            <h2 style="text-align: center; color: #1e3c72; margin-bottom: 2rem; font-size: 2rem;">Başlıca Zararlar</h2>
+
+            <div class="zarar-item">
+                <h3>💧 Su Kirliliği</h3>
+                <p>Tekstil boyama ve işleme süreçlerinde kullanılan kimyasal maddeler nehirlere ve denizlere karışmaktadır. Bu kimyasallar su kaynaklarını kirletir, su canlılarına zarar verir ve içme suyu kalitesini düşürür. Bir kot pantolonun üretimi için yaklaşık 7.500 litre su kullanılmaktadır.</p>
+            </div>
+
+            <div class="zarar-item">
+                <h3>🌫️ Hava Kirliliği</h3>
+                <p>Tekstil atıklarının yakılması sırasında atmosfere zararlı gazlar salınır. Sentetik kumaşların yanması, toksik duman ve mikroplastikler üretir. Bunlar hava kalitesini düşürür ve solunum yolu hastalıklarına neden olabilir.</p>
+            </div>
+
+            <div class="zarar-item">
+                <h3>🗑️ Çöp Depolama Alanlarının Dolması</h3>
+                <p>Sentetik kumaşlar doğada yüzlerce yıl parçalanmaz. Çöplüklerde biriken tekstil atıkları büyük alanlar kaplar ve toprak kirliliğine yol açar. Her yıl üretilen giysilerin %73'ü çöplüklerde son bulur veya yakılır.</p>
+            </div>
+
+            <div class="zarar-item">
+                <h3>🐠 Mikroplastik Kirliliği</h3>
+                <p>Sentetik kumaşların yıkanması sırasında milyonlarca mikroplastik lif sulara karışır. Bu mikroplastikler deniz canlıları tarafından yutulur ve besin zincirine girerek sonunda insanlara kadar ulaşır. Bir polyester giysinin tek yıkanışında 700.000'e kadar mikroplastik lif salınabilir.</p>
+            </div>
+
+            <div class="zarar-item">
+                <h3>🌡️ İklim Değişikliği</h3>
+                <p>Tekstil endüstrisi küresel karbon emisyonlarının %10'undan sorumludur. Hızlı moda (fast fashion) trendi, sürekli yeni ürün talebi yaratarak karbon ayak izini artırır. Üretim, nakliye ve atık yönetimi süreçleri sera gazı emisyonlarına büyük katkıda bulunur.</p>
+            </div>
+
+            <div class="zarar-item">
+                <h3>🌾 Toprak Kirliliği</h3>
+                <p>Çöplüklerde biriken tekstil atıkları, içerdikleri kimyasal boyalar ve ağır metaller nedeniyle toprağa sızar. Bu kirlilik tarım arazilerini kullanılamaz hale getirebilir ve bitki örtüsüne zarar verir.</p>
+            </div>
+        </div>
+
+        <div class="warning-box">
+            <h3>
+                <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Examples</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 2rem;
+        }
+
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            text-align: center;
+            font-size: 2rem;
+        }
+
+        h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #667eea;
+        }
+
+        /* Example 1: Two-Column Layout */
+        .two-column {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border-radius: 8px;
+        }
+
+        .image-column {
+            flex: 0 0 40%;
+        }
+
+        .image-column img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .text-column {
+            flex: 1;
+        }
+
+        .text-column h3 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .text-column p {
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        /* Example 2: Perfect Circles */
+        .circles-container {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 2rem;
+        }
+
+        .circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .circle:hover {
+            transform: scale(1.1);
+        }
+
+        .circle-1 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .circle-2 {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .circle-3 {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .circle-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #667eea;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Example 3: Responsive Images in Flexbox */
+        .flex-gallery {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .image-card {
+            flex: 0 0 auto;
+            max-width: 250px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .image-card-content {
+            padding: 1rem;
+        }
+
+        .image-card-content h4 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        .code-example {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 1rem;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin-top: 1rem;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+
+        .code-example .comment {
+            color: #6a9955;
+        }
+
+        .code-example .property {
+            color: #9cdcfe;
+        }
+
+        .code-example .value {
+            color: #ce9178;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .two-column {
+                flex-direction: column;
+            }
+
+            .image-column {
+                flex: 0 0 auto;
+                width: 100%;
+            }
+
+            .circles-container {
+                gap: 1rem;
+            }
+
+            .circle {
+                width: 120px;
+                height: 120px;
+            }
+
+            .circle-image {
+                width: 120px;
+                height: 120px;
+            }
+
+            body {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Layout & Image Responsiveness Examples</h1>
+
+    <!-- Example 1: Two-Column Layout -->
+    <div class="section">
+        <h2>1. Two-Column Layout (Image Left, Text Right)</h2>
+        
+        <div class="two-column">
+            <div class="image-column">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500" alt="Laptop and code">
+            </div>
+            <div class="text-column">
+                <h3>Flexible Two-Column Design</h3>
+                <p>This layout uses Flexbox to create a responsive two-column design. The image takes up 40% of the width while the text fills the remaining space.</p>
+                <p>On mobile devices, the columns stack vertically for better readability. The layout adapts seamlessly to different screen sizes.</p>
+                <p><strong>Key CSS:</strong> display: flex, flex: 0 0 40%, gap: 2rem</p>
+            </div>
+        </div>
+
+        <div class="code-example">
+<span class="comment"> 
+
+<span class="property">
+    <span class="property">
+
+<span class="property">
+    <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+
+        </div>
+    </div>
+
+    <!-- Example 2: Perfect Circles -->
+    <div class="section">
+        <h2>2. Perfect Circles with Fixed Dimensions</h2>
+        
+        <div class="circles-container">
+            <div class="circle circle-1">
+                Circle 1
+            </div>
+            <div class="circle circle-2">
+                Circle 2
+            </div>
+            <div class="circle circle-3">
+                Circle 3
+            </div>
+            <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=150&h=150&fit=crop" alt="Profile" class="circle-image">
+        </div>
+
+        <div class="code-example">
+<span class="comment"> </span>
+<span class="property"></span> 
+<span class="comment"></span>
+<span class="property"></span> 
+        </div>
+    </div>
+    <!-- Example 3: nsive Images in Flexbox -->
+    <div class="section">Respo
+        <h2>
+            
+        </h2>
+        
+        <div class="flex-gallery">
+            <div class="image-card">
+                <img src="https://images.unsplash.com/photo-1461988320302-91bde64fc8e4?w=300" alt="Design">
+                <div class="image-card-content">
+                    <h4></h4>
+                    <p></p>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=300" alt="Development">
+                <div class="image-card-content">
+                    <h4>Development</h4>
+                    <p>Maintains aspect ratio</p>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=300" alt="Technology">
+                <div class="image-card-content">
+                    <h4>Technology</h4>
+                    <p>Flexible layout</p>
+                </div>
+            </div>
+        </div>
+        <div class="code-example">
+<span class="comment">
+<span class="property"></span>
+    <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+    <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+<span class="property"></span> 
+    <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+    <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+    <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Examples</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 2rem;
+        }
+
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .description {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-left: 4px solid #667eea;
+            margin-bottom: 1.5rem;
+            border-radius: 5px;
+        }
+
+        /* Example 1: Three-Column Responsive Grid */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .grid-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .grid-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .grid-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .grid-item-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            padding: 1rem;
+            transform: translateY(100%);
+            transition: transform 0.3s;
+        }
+
+        .grid-item:hover .grid-item-content {
+            transform: translateY(0);
+        }
+
+        /* Example 2: Equal Width Columns with 20px Gap */
+        .three-column-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+        }
+
+        .column {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            color: white;
+            text-align: center;
+        }
+
+        .column h3 {
+            margin-bottom: 1rem;
+        }
+
+        /* Example 3: Grid vs Flexbox Comparison */
+        .comparison-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .demo-box {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 2px solid #667eea;
+        }
+
+        .demo-box h3 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        /* Grid Demo */
+        .grid-demo {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        /* Flexbox Demo */
+        .flex-demo {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .demo-item {
+            background: #667eea;
+            color: white;
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .grid-demo .demo-item {
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .flex-demo .demo-item {
+            flex: 0 0 calc(33.333% - 7px);
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Special grid item that spans 2 columns */
+        .grid-demo .demo-item:nth-child(4) {
+            grid-column: span 2;
+            background: #764ba2;
+        }
+
+        .code-example {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 1rem;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin-top: 1rem;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+
+        .comment {
+            color: #6a9955;
+        }
+
+        .property {
+            color: #9cdcfe;
+        }
+
+        .value {
+            color: #ce9178;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .comparison-table th {
+            background: #667eea;
+            color: white;
+            font-weight: bold;
+        }
+
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 0.2rem 0.5rem;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .image-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .comparison-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .image-grid,
+            .three-column-layout {
+                grid-template-columns: 1fr;
+            }
+
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .grid-demo,
+            .flex-demo {
+                grid-template-columns: 1fr;
+            }
+
+            .flex-demo .demo-item {
+                flex: 0 0 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Grid Mastery</h1>
+
+    <!-- Example 1: Three-Column Image Grid -->
+    <div class="section">
+        <h2>1. </h2>
+        <div class="description">
+            <strong></strong> Automatically creates equal-width columns that adapt to screen size. On tablets, it shows 2 columns, and on mobile, it stacks to 1 column.
+        </div>
+
+        <div class="image-grid">
+            <div class="grid-item">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop" alt="Technology">
+                <div class="grid-item-content">
+                    <h4>Technology</h4>
+                </div>
+            </div>
+            <div class="grid-item">
+                <img src="https://images.unsplash.com/photo-1461988320302-91bde64fc8e4?w=400&h=300&fit=crop" alt="Design">
+                <div class="grid-item-content">
+                    <h4>Design</h4>
+                </div>
+            </div>
+            <div class="grid-item">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=300&fit=crop" alt="Development">
+                <div class="grid-item-content">
+                    <h4>Development</h4>
+                </div>
+            </div>
+            <div class="grid-item">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=300&fit=crop" alt="Team">
+                <div class="grid-item-content">
+                    <h4>Collaboration</h4>
+                </div>
+            </div>
+            <div class="grid-item">
+                <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=400&h=300&fit=crop" alt="Innovation">
+                <div class="grid-item-content">
+                    <h4>Innovation</h4>
+                </div>
+            </div>
+            <div class="grid-item">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&h=300&fit=crop" alt="Business">
+                <div class="grid-item-content">
+                    <h4>Business</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-example">
+<span class="comment"></span>
+<span class="property"></span> 
+    <span class="property"></span> <span class="value"></span>
+    <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+    <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+
+
+<span class="comment"></span>
+<span class="property"></span> 
+    <span class="property"></span> 
+        <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+    
+
+
+<span class="property/span> 
+    span class="property></span> 
+        <span class="property"></span> <span class="value"></span> <span class="comment"></span>
+    
+
+        </div>
+    </div>
+
+    <!-- Example 2: Three Equal Columns -->
+    <div class="section">
+        <h2>2. Three Equal-Width Columns with 20px Gaps</h2>
+        <div class="description">
+            <strong>Perfect for:</strong> Feature sections, pricing tables, service cards. Each column gets exactly the same width with consistent spacing.
+        </div>
+
+        <div class="three-column-layout">
+            <div class="column">
+                <h3>Column 1</h3>
+                <p>Equal width with perfect spacing</p>
+            </div>
+            <div class="column">
+                <h3>Column 2</h3>
+                <p>Grid makes this effortless</p>
+            </div>
+            <div class="column">
+                <h3>Column 3</h3>
+                <p>No math required!</p>
+            </div>
+        </div>
+
+        <div class="code-example">
+<span class="comment"></span>
+<span class="property"></span> 
+    <span class="property"></span> <span class="value"></span>
+    <span class="property"></span> <span class="value"></span>
+    <span class="property"></span> <span class="value"></span>
+
+
+<span class="comment"></span>
+<span class="property"></span> 
+    <span class="property"></span> <span class="value"></span>
+    <span class="property"></span> <span class="value"></span>
+    <span class="property"></span> <span class="value"></span>
+<span class="comment"></span>
+        </div>
+    </div>
+
+    <!-- Example 3: Grid vs Flexbox -->
+    <div class="section">
+        <h2>3. CSS Grid vs Flexbox - Key Differences</h2>
+        
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>CSS Grid</th>
+                    <th>Flexbox</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Layout Type</strong></td>
+                    <td><span class="highlight">2D</span> (rows AND columns)</td>
+                    <td><span class="highlight">1D</span> (single direction)</td>
+                </tr>
+                <tr>
+                    <td><strong>Best For</strong></td>
+                    <td>Page layouts, complex grids, overlapping content</td>
+                    <td>Navigation bars, content alignment, flexible containers</td>
+                </tr>
+                <tr>
+                    <td><strong>Control</strong></td>
+                    <td>Container defines child positions</td>
+                    <td>Children define their own sizes</td>
+                </tr>
+                <tr>
+                    <td><strong>Gaps</strong></td>
+                    <td>Built-in gap property (easy!)</td>
+                    <td>gap property (modern) or margins</td>
+                </tr>
+                <tr>
+                    <td><strong>Alignment</strong></td>
+                    <td>align-items, justify-items, place-items</td>
+                    <td>align-items, justify-content</td>
+                </tr>
+                <tr>
+                    <td><strong>Browser Support</strong></td>
+                    <td>All modern browsers (95%+)</td>
+                    <td>Excellent (98%+)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="comparison-container">
+            <div class="demo-box">
+                <h3>🎯 CSS Grid Demo</h3>
+                <p style="margin-bottom: 1rem; color: #555;">Notice item 4 spans 2 columns - easy with Grid!</p>
+                <div class="grid-demo">
+                    <div class="demo-item">1</div>
+                    <div class="demo-item">2</div>
+                    <div class="demo-item">3</div>
+                    <div class="demo-item">4 (spans 2)</div>
+                    <div class="demo-item">5</div>
+                </div>
+            </div>
+
+            <div class="demo-box">
+                <h3>📦 Flexbox Demo</h3>
+                <p style="margin-bottom: 1rem; color: #555;">Items wrap but maintain flexible sizing</p>
+                <div class="flex-demo">
+                    <div class="demo-item">1</div>
+                    <div class="demo-item">2</div>
+                    <div class="demo-item">3</div>
+                    <div class="demo-item">4</div>
+                    <div class="demo-item">5</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-example">
+<span class="comment">/* GRID: Two-dimensional control */</span>
+<span class="property">.grid-demo</span> {
+    <span class="property">display</span>: <span class="value">grid</span>;
+    <span class="property">grid-template-columns</span>: <span class="value">repeat(3, 1fr)</span>;
+    <span class="property">gap</span>: <span class="value">10px</span>;
+}
+
+<span class="property">.grid-demo .item:nth-child(4)</span> {
+    <span class="property">grid-column</span>: <span class="value">span 2</span>; <span class="comment">/* Easy spanning! */</span>
+}
+
+<span class="comment">/* FLEXBOX: One-dimensional flow */</span>
+<span class="property">.flex-demo</span> {
+    <span class="property">display</span>: <span class="value">flex</span>;
+    <span class="property">gap</span>: <span class="value">10px</span>;
+    <span class="property">flex-wrap</span>: <span class="value">wrap</span>;
+}
+
+<span class="property">.flex-demo .item</span> {
+    <span class="property">flex</span>: <span class="value">0 0 calc(33.333% - 7px)</span>; <span class="comment">/* Manual sizing */</span>
+}
+        </div>
+
+        <div class="description" style="margin-top: 2rem;">
+            <strong>💡 When to use what:</strong><br><br>
+            <strong>Use Grid when:</strong> You need precise 2D layouts, need items to span rows/columns, building page layouts, creating image galleries<br><br>
+            <strong>Use Flexbox when:</strong> You need simple 1D layouts, aligning items in a row/column, creating navigation bars, centering content, building flexible components
+        </div>
+    </div>
+</body>
+</html>
